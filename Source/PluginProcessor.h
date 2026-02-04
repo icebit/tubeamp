@@ -8,6 +8,7 @@
 
 #pragma once
 
+#include "juce_audio_basics/juce_audio_basics.h"
 #include <JuceHeader.h>
 
 //==============================================================================
@@ -56,7 +57,7 @@ public:
     juce::AudioProcessorValueTreeState parameters;
     juce::AudioProcessorValueTreeState::ParameterLayout createParameterLayout();
 
-    juce::dsp::IIR::Filter<float> lowPassFilter;
+    juce::dsp::IIR::Filter<float> leftFilter, rightFilter;
 
     JUCE_DECLARE_NON_COPYABLE_WITH_LEAK_DETECTOR (TubeampAudioProcessor)
 };
